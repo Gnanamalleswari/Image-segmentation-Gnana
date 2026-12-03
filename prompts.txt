@@ -1,0 +1,16 @@
+Prompts used for the Gemini test images, one per image.
+
+01.png: A school sports hall being cleared after an exam, photographed from the stage: long rows of grey plastic chairs, caretakers folding and stacking them onto trolleys, pupils filing out at the far end, and a caged clock high on the wall above the climbing bars.
+02.png: A single red car parked alone on a wide empty salt flat under a clear sky, with one person standing beside it holding a large wall clock.
+03.png: A street fair at dusk seen from a first-floor window: hundreds of people between food stalls, folding chairs everywhere, a few cars squeezed along the edge and a lamp-post clock in the middle of the crowd.
+04.png: A cross-stitch embroidery, with the stitches and fabric weave visible, of a taxi rank at night: a queue of cars with lit roof signs, passengers waiting on a long bench, and a lit clock face on a tower above them.
+05.png: A car boot sale photographed from behind a hatchback: the open boot full of clocks and lamps, camping chairs on the grass and buyers leaning in.
+06.png: A crowded home garage workshop: a person lying on a creeper half under a car, folding chairs hung high on wall hooks, tools on a pegboard, and a round clock hanging crooked among the tools.
+07.png: A blue and white willow-pattern porcelain plate design of a busy riverside market: shoppers crossing a small bridge, a delivery van and a car by the stalls, garden chairs outside a tea pavilion, and a clock set in the pavilion roof.
+08.png: A rooftop car park where restaurant chairs have been placed on the bonnets and roofs of parked cars for an art installation, with visitors walking between them and a digital clock on a pillar.
+09.png: A chalk drawing on a blackboard of a person sitting on a chair, a car and a clock, drawn in white and coloured chalk with smudges.
+10.png: A drained outdoor swimming pool seen from the diving board: one office chair standing on its back in the deep end and a large wall clock lying flat on the tiles beside it, nobody in the frame.
+
+What the images show where they differ from the prompts above (checked by eye after the run):
+06.png: The garage, the person on the creeper under the car, the folding chairs on wall hooks and the round clock on the pegboard are all there, but the clock hangs straight, not crooked.
+The other nine images match their prompts.
